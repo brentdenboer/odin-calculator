@@ -28,3 +28,20 @@ function operate(operator, num1, num2) {
       console.log("Operator invalid");
   }
 }
+
+function createButtonsObject() {
+  const buttons = {};
+
+  document.querySelectorAll("button").forEach((button) => {
+    buttons[button.id] = button;
+  });
+
+  return buttons();
+}
+
+function main() {
+  let firstInput;
+  let operatorInput;
+  let secondInput;
+  const buttons = createButtonsObject();
+}
